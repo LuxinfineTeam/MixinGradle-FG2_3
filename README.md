@@ -1,3 +1,6 @@
+# Репозиторий больше не поддерживается
+MixinGradle плагин внедрен в https://github.com/LuxinfineTeam/ForgeGradle-1_2 - рекомендуется перейти на этот репозиторий
+
 # MixinGradle 0.6 extended
 Это форк проекта https://github.com/SpongePowered/MixinGradle (ветка 0.6)
 Плагин расчитан на использование в связке с https://github.com/LuxinfineTeam/ForgeGradle-2_3
